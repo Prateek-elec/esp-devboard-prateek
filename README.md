@@ -67,6 +67,16 @@ Off-the-shelf ESP32 boards usually skip the battery. This one is built for porta
 - [ ] 3D renders and photos of the assembled board
 - [ ] Example Arduino / ESP-IDF sketches for the onboard sensors
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/PIXBIT"><img src="https://raw.githubusercontent.com/Prateek-elec/PIXBIT/main/docs/banner.png" alt="PIXBIT handheld console"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/PIXBIT">PIXBIT handheld console</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/ip5310-power-bank-module"><img src="https://raw.githubusercontent.com/Prateek-elec/ip5310-power-bank-module/main/docs/banner.png" alt="IP5310 power bank"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/ip5310-power-bank-module">IP5310 power bank</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/usb-c-lipo-charger-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/usb-c-lipo-charger-pcb/main/docs/banner.png" alt="USB-C LiPo charger"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/usb-c-lipo-charger-pcb">USB-C LiPo charger</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar
