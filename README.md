@@ -67,6 +67,31 @@ Off-the-shelf ESP32 boards usually skip the battery. This one is built for porta
 - [ ] 3D renders and photos of the assembled board
 - [ ] Example Arduino / ESP-IDF sketches for the onboard sensors
 
+## Applications
+
+- Battery-powered IoT sensors and wearables
+- Learning ESP32-C3 with Arduino or ESP-IDF
+- Base for your own ESP32-C3 product board
+
+## FAQ
+
+<details><summary><b>Does it need a USB-UART chip?</b></summary>
+
+No. The ESP32-C3 has native USB, so USB-C goes straight to the chip for flashing and serial.
+
+</details>
+
+<details><summary><b>Can it run on a battery?</b></summary>
+
+Yes, it charges a single-cell LiPo and regulates 3.3 V.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **ESP32-C3 dev board KiCad** · **ESP32-C3 LiPo board** · **USB-C ESP32 board** · **RISC-V IoT board** · **open source ESP32 board**.
+
+
 ## More projects
 
 <table>
