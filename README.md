@@ -13,6 +13,11 @@
 
 ---
 
+<p align="center">
+[![View PCB in browser](https://img.shields.io/badge/View_PCB-in_browser-6E40C9?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/esp-devboard-prateek/blob/main/hardware/kicad/esp32prj.kicad_pcb)
+[![View schematic](https://img.shields.io/badge/View-schematic-0E7490?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/esp-devboard-prateek/blob/main/hardware/kicad/esp32prj.kicad_sch)
+</p>
+
 ## Highlights
 
 - 🔋 **Battery-ready:** single-cell LiPo charging built in, so your IoT node runs untethered.
